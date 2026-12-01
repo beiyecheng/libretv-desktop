@@ -1,0 +1,12 @@
+# LibreTV 配置模板
+# deploy.ps1 会把本文件转成 GBK 编码写入目标目录的 config.ini
+
+PORT=8080
+HOST=127.0.0.1
+
+# 预置直播源：单行 JSON 数组，字段 name / url / epg（epg 可省）
+DEFAULT_LIVE_SOURCES=[{"name":"央视+卫视 · peterH","url":"https://peterhchina.github.io/iptv/CNTV-V4.m3u","epg":"https://peterhchina.github.io/iptv/EPG.xml"},{"name":"国内 473 台 · Guovin","url":"https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/ipv4/result.m3u"},{"name":"卫视+影视 · zbds","url":"https://live.zbds.top/tv/iptv4.m3u"},{"name":"综合 544 台 · et6jt3","url":"https://ET6jt3.github.io/iptv/tv/iptv4.m3u"},{"name":"港澳台海外 · YueChan","url":"https://cdn.jsdelivr.net/gh/YueChan/Live@main/GNTV.m3u"},{"name":"海外中文 · iptv-org","url":"https://iptv-org.github.io/iptv/countries/cn.m3u"}]
+
+# 下面两项由客户端自动写入/读取，一般不用手改
+# WINDOW_BOUNDS=160,55,1920,1230
+# WINDOW_MAXED=0

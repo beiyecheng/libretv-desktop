@@ -1,0 +1,20 @@
+# 部署产物（脚本生成，不入库）
+dist/
+*.exe
+*.dll
+.next/
+node_modules/
+public/
+server.js
+package.json
+package-lock.json
+config.ini
+logs/
+.backup/
+/使用说明.txt
+
+# 系统/编辑器
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
