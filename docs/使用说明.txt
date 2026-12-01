@@ -38,9 +38,11 @@ F11                        沉浸全屏：标题栏自动隐藏、连任务栏�
 四、密码与直播源
 ----------------------------------------
 无需密码，打开即用。
-已预置 6 个直播源，见「直播」页：
-  Guovin 国内 473 台 / et6jt3 544 台 / zbds 338 台
-  peterH 央视+卫视 284 台（带 EPG）/ iptv-org 157 台 / YueChan 港澳台 130 台
+已预置 10 个直播源，见「直播」页：
+  央视+卫视：peterH（284 台，带 EPG）
+  国内综合：Guovin 国内 IPv4 / Guovin 全量（含 IPv6）/ suxuang / aptv
+  卫视影视：zbds 338 台 / et6jt3 544 台
+  港澳台海外：YueChan 130 台 / iptv-org 海外中文 / fanmingming IPv6 专用
 点播（电影/电视剧）仍需自己添加有授权的接口：
   齿轮 →「视频源」→ 填 https://源站/api.php/provide/vod
 
